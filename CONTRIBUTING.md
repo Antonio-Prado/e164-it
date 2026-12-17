@@ -31,7 +31,7 @@ If you plan a larger change, open an issue first to align on approach.
 
 ### Requirements
 
-- **Node.js 22** (see `.nvmrc` / `.node-version`)
+- **Node.js 26** (see `.nvmrc` / `.node-version`)
 - npm
 
 ### Install
